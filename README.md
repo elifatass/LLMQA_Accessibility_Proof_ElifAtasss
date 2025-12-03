@@ -30,9 +30,9 @@ Bu depodaki `accessibility_test.js` dosyası, **Cypress** kullanılarak yazılm�
     ```
     *(Not: Eğer dosyanız başka bir klasördeyse yolu düzeltiniz.)*
 
-## ⚙️ Test Mantığı (Scrum Master Güncellemesi)
+## ⚙️ Test Mantığı 
 
-Test kodu, Scrum Master Ali Bey'in geri bildirimi doğrultusunda **Liste Karşılaştırması** metodunu kullanacak şekilde güncellenmiştir:
+Test kodu, Scrum Master'ın geri bildirimi doğrultusunda **Liste Karşılaştırması** metodunu kullanacak şekilde güncellenmiştir:
 
 1.  **Golden List (Beklenen Öğeler):** Klavye odağının gelmesi gereken tüm etkileşimli öğelerin ID'leri manuel olarak tanımlanmıştır.
 2.  **Actual List (Gerçekleşen Öğeler):** Test çalışırken, `Tab` tuşuna her basıldığında odaklanan öğelerin ID'leri sırasıyla kaydedilir.
